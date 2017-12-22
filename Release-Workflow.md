@@ -19,6 +19,8 @@ _Draft - ideas welcome_
 5. Tag code in master branch with version number
 6. Create release with changelog entries from `CHANGELOG.md`
 
+_Alternative to 3.-5.: Tag & direct push to upstream?_
+
 ## Deploy
 * Upload release to Puppet Forge
   - Create package with `puppet module build`
