@@ -13,13 +13,13 @@ _Draft - ideas welcome_
    - Create changelog with `bundle exec rake changelog`
 2. `metadata.json` update version number
 3. Create PR
+   - Create new branch `vx.y.z`
    - `commit` message: "New release x.y.z"
+   - Tag commit with version number `x.y.z`
+   - Push commit to upstream
    - Label PR with `no changelog`
 4. Merge
-5. Tag code in master branch with version number
-6. Create release with changelog entries from `CHANGELOG.md`
-
-_Alternative to 3.-5.: Tag & direct push to upstream?_
+5. Create release with changelog entries from `CHANGELOG.md`
 
 ## Deploy
 * Upload release to Puppet Forge
