@@ -23,7 +23,7 @@ _Draft - ideas welcome_
 
 ## Deploy
 * Upload release to Puppet Forge
-  - Create package with `puppet module build`
+  - Create package with `pdk build`
   - Upload via website
   - _Should be automated with Travis CI in the future_
 * On major releases:
