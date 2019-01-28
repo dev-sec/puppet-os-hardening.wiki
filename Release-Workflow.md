@@ -21,6 +21,9 @@ _Draft - ideas welcome_
 4. Create release with changelog entries from `CHANGELOG.md` (mark headlines as H3 --> `###`)
 
 ## Deploy
+* Adjust file permissions for Puppet Forge
+  - Run `tools/fix_permissions`
+  - _Hopefully this will be fixed in `pdk`?_
 * Upload release to Puppet Forge
   - Create package with `pdk build`
   - Upload via website
