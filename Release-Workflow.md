@@ -11,6 +11,7 @@ _Draft - ideas welcome_
 1. Create new changelog
    - Create new branch `vx.y.z`
    - `metadata.json` update version number
+   - Copy this file to `test/fixtures/`
    - Create changelog with `bundle exec rake changelog`
 2. Create PR
    - `commit` message: "New release x.y.z" (signoff --> `-s`)
