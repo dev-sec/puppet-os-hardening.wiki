@@ -5,7 +5,7 @@ _Draft - ideas welcome_
 ## Prepare
 * Close (+label) processed pull requests / issues
 * Update milestones --> nothing open for the upcoming release
-* [Travis CI](https://travis-ci.org/dev-sec/puppet-os-hardening) must be "green" on latest build
+* [Actions](https://github.com/dev-sec/puppet-os-hardening/actions) must be "green" on latest build
 
 ## Release
 1. Create new changelog
